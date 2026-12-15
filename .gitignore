@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/*.cs
+!/icon.ico
+!/build.ps1
+!/clear.ps1
+BuildStamp.cs
